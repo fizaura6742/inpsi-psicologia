@@ -1,0 +1,16 @@
+# INPSI Psicologia
+> Psicoterapia e psicanálise em Aracaju, SE, com atendimento presencial e online. Um espaço de escuta para cuidar da saúde mental, com acolhimento, sigilo e respeito pela história de cada pessoa.
+
+## Páginas principais
+- [INPSI Psicologia](https://fizaura6742.github.io/inpsi-psicologia/): Página oficial com sobre, áreas de cuidado, como funciona, vídeos educativos e agendamento.
+- [Áreas de cuidado](https://fizaura6742.github.io/inpsi-psicologia/#cuidados): Ansiedade e estresse, autoestima e autoconhecimento, relacionamentos, luto e mudanças de vida, depressão e sofrimento psíquico e psicanálise.
+- [Como funciona](https://fizaura6742.github.io/inpsi-psicologia/#como-funciona): Primeiro contato, primeira sessão e processo terapêutico, sem necessidade de encaminhamento médico.
+- [Agendar uma conversa](https://fizaura6742.github.io/inpsi-psicologia/#contato): Solicitação de agendamento pelo formulário da página.
+
+## Fatos principais
+- Responsável: Kercilany Manoela Santos.
+- Atendimento presencial em Aracaju, SE, na Rua Riachão, 600, em espaço reservado.
+- Atendimento online por videochamada, com o mesmo cuidado, sigilo e regularidade do presencial.
+- Sigilo e ética profissional em todas as sessões.
+- Primeira conversa sem compromisso; formato, horários e valores são combinados com transparência na primeira sessão.
+- Abordagens: psicologia e psicanálise, com escuta clínica e respeito à singularidade de cada pessoa.
